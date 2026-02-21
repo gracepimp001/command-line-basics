@@ -1,0 +1,1 @@
+I am learning Node.js because I want to understand backend architecture and learn how to build scalable, high-performance server-side applications. Mastering Node.js will give me the technical depth needed to understand how data flows between the client and the server, which is crucial for building robust environments.zxcsdettgvv
